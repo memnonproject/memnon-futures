@@ -1,0 +1,60 @@
+# Design synthesis — December 18, 2026
+
+This companion to the illustrated PDF captures the follow-on discussion in a searchable format. All new dimensions, tuning examples, time constants and animation concepts below are **proposals**, not measured performance. Source lineage is identified explicitly.
+
+## 1. Throatholes: the Earth as a vocal tract
+
+**Legacy basis:** Duffey, *Memnon and Solar Thermal Music*, Fig. 6 (p. 7), a blade adjacent to a ground opening and stepped resonant cavities; moving solar shadows and heat-deformed formant structures. Notebook unnumbered whistle/baffle sketch (IMG_2309) also explores variable-length tubes and annular flow paths.
+
+**New extension:** a 6 × 4 m aperture and 2.4 m recessed cavity, 2.2 m fin to the east and three receiver positions offset 1.2 m north of center. At latitude 42.5° N at equinox, rays to the recessed receivers can pass through the rim only at certain times; the initial centered geometry was never lit in the model. Separate a screened solar thermoacoustic exciter from an acoustic tract with variable cross-sections, side branches or paired resonators. A rich source is needed for audible vowel-like formant shaping; filtering a pure tone is not equivalent to producing speech. Safety and access: protected apertures, drainage, contamination, hot components, optical exclusion zones; verify coupling and sound level.
+
+**Animation seed (50 s):** 0–8 landscape dawn with a silent slit; 8–18 overhead shadow sweep and true solar-time readout; 18–30 cross-section showing delayed heating and separate excitation/filtering; 30–42 eye-level walk past a succession of cavities with changing spectral envelope; 42–50 twilight, persistence then silence. No fabricated instant switching; time compression explicit.
+
+**Sound:** begin with one sustained source and compare two adjustable spectral peaks. Multiple harmonically related sites could form an acoustic geography; test listening position before specifying pitch sets. Alternative: fixed cavities and independently shadow-gated tubes, with no moving cavity walls. First test: a non-concentrating 1:5 shadow geometry model, then a bench measurement of transfer response for one exciter plus adjustable cavity.
+
+## 2. Floral Memnonia: a flower that opens and sings
+
+**Legacy basis:** Fig. 7 (p. 8), pointed petal forms and central tube cluster. Bimetal project notebook p. 107; p. 83 and p. 85 shade/linkage concepts; p. 103 microtonal clustering; p. 135 telescoping tube sketch marked Tested, OK.
+
+**New extension:** six provisional 3.3 m sculptural petals with counterbalanced hinges; separately actuated slow thermal motion (e.g. 12–77° from vertical). The stamen-like resonator cluster is a distinct acoustic subsystem. Use independent fixed or tracked optical receivers initially. Moving a reflective petal does not automatically keep a focus fixed: specular mirror normal bisects direction to sun and direction to receiver, and the ray envelope must be checked. Decorative petals can be non-concentrating; alternative is independently tracked reflectors and fixed outer petals. Separate fast shade gating from slow flower unfolding. Do not equate petal movement with resonator pitch change unless a linkage and acoustic calibration demonstrate it.
+
+**Animation seed (45 s):** 0–8 near-closed silhouette before sunrise; 8–18 time-lapse of independently emerging petals; 18–27 close-up of counterbalance and thermally driven hinge; 27–37 separate optical paths/central resonators, with voices entering after their thermal threshold; 37–45 distant shot, cloud passage and delayed partial recovery. Petal motion driven by local irradiance/thermal state, not arbitrary keyframes.
+
+**Sound:** one possible six-voice 4:5:6 grouping, e.g. 160/162, 200/202.5, 240/243 Hz, creates heterodyne-like perceptual beating when overlapping voices radiate. Frequencies are examples, not measured tube design values. Compare fixed-pitch choir against a telescoping stamen variant. First test: one balanced lightweight petal, measured force/stroke/friction versus actuator work, then a separately proven singing tube. The current video does not simulate the proposed fast shutters; its 500–950 s thermal constants are illustrative.
+
+## 3. Washington Monumemnonium: a monumental musical sundial
+
+**Legacy basis:** Fig. 9 (p. 9), obelisk shadow and distributed collectors/resonators. Fig. 8 Memnonic Lattice and notebook pp. 101, 103, 133 connect spatial organization and harmony. Duffey's own spreadsheet SOTA shadows.xls already investigates shadow velocities and musical tempo, so this link is not a new invention.
+
+**New extension:** treat structure as a gnomon and array as a spatial score, with independent shadow-gated solar voices. The benchmark is an idealized 169.25 m obelisk at 38.9° N, not a proposal to alter the historic monument. At solar noon, ideal flat-ground tip lengths are approximately 47 m at summer solstice, 137 m equinox, 323 m winter solstice. Equinox noon tip velocity near 0.95 m/min (not constant through day); station spacing along the path can be selected from target time intervals. Full shadow footprint and penumbra, not tip alone, govern receiver exposure. A hypothetical 12 m pilot gnomon with 16 stations in bands at northings 5, 8.5, 18 m explores seasonal selection; station count/locations are provisional, not surveyed. At equinox the point-tip trace is an east-west line at H tan(latitude).
+
+**Animation seed (60 s):** 0–10 ground-level dawn and long shadow; 10–22 map view of shadow advancing through distributed resonators, with local solar-time labels; 22–35 moving pedestrian viewpoint and delayed onset/release; 35–50 three seasonal maps showing different active pitch neighborhoods; 50–60 wide sunset. Distinguish geometric shadow crossings from the later thermal state and sound. Consider sunlight-activated or shade-release voicing rather than assuming shade supplies heat.
+
+**Sound:** a Tonnetz-inspired pitch lattice, using neighboring consonant relationships and selected microtonal variations. A walker experiences spatial combinations while day and season change memberships. Alternatives: a smaller autonomous gnomon pilot vs a monumental site-specific work; rings vs shadow-adapted pitch lattice. First test: calculate footprint crossings for three receivers and log actual irradiance and temperature over a clear day before scaling toward sixteen.
+
+## 4. Cross-synthesis without conflation
+
+Cloud Choreography visualizes collective transitions in a field of independently actuated shades. Throatholes use shadow to sculpt acoustic articulation; Flower uses thermal movement to enact morphology; Monumemnonium uses astronomical motion to orchestrate a spatial sound field. Harmonic Landscapes explores pitch relationships as physical geography, grounded in the original lattice and notebook Tonnetz references. The same mathematical vocabulary is useful across them without making them one artwork.
+
+Shared model: C dT/dt = absorbed solar power minus convective/radiative/conductive losses. A separate hot/cold threshold with hysteresis can govern an actuator. Acoustic onset and extinction have their own gradient thresholds and timescales, and should not be assumed to match actuator temperature. First-order response is only a starting approximation. Seconds/minutes of thermal response, hours of solar movement, annual solar cycles, and audio-frequency oscillations are independent timescales.
+
+The existing silent 42 s study is three 14 s chapters, each compressing about 12.4 h of idealized equinox geometry. It uses 10 s physical model increments and illustrative throat/pilot thermal constants 75–240 s, flower 500–950 s. No fitted thermal dynamics, real cloud data, detailed ray trace, acoustic propagation or sound calibration. Future simulations should show solar time and model state explicitly, and use prototype measurements. Wind remains deferred for Cloud Choreography.
+
+## 5. Source trail and outstanding evidence
+
+- [Memnon paper](https://github.com/memnonproject/memnon-challenge/blob/main/Memnon%20and%20Solar%20Thermal%20Music.pdf), Figs. 6–9, pp. 7–9. The original figures were inspected in the previously uploaded revised PDF, not presumed byte-identical to the GitHub file.
+- [Legacy archive](https://github.com/memnonproject/memnon-archive): `04_Prototypes/solar bimetallic reciprocating engine/IMG_2261.heic`, and related bimetal notes; the existing prototype is the authority for actual linkage geometry.
+- `03_Engineering_methods_and_data/misc engineering calculations and methods/SOTA shadows.xls` — sheets shadow calcs, avg tempo; 550 ft monument example, ~53.47 ft over 15 min (3.565 ft/min). Original connection of shadows and tempo.
+- `03_Engineering_methods_and_data/solar ephemeris design/SOTA ephemeris.xls` — Rabl methodology; saved standard meridian 208 versus note 75 for EST and anomalous saved zenith ~114.9° for April 11 2018 at 1pm; verify longitude sign, meridian and time before reuse; no changes made.
+- `03_Engineering_methods_and_data/misc engineering calculations and methods/SOTA resonance.xls` — interval ratios and stepped geometry. Same folder `SOTA tube set design.xls` — nominal quarter-wave lengths and correction.
+- `03_Engineering_methods_and_data/sota tube design misc/SOTA experimental data.xls` — tube data, Chen series: 17.3 cm/498.181 Hz, 20.5/436.96, 24.5/375.37 (uncertainty noted), 27.5/342.24, 31.5/297.42. Notebook harmonic sets match two of these. Treat drift, geometry and conditions as part of measurement context rather than forcing ideal quarter-wave fit.
+- Notebook photographs (provisional Notebook A; page numbering honored, dates intentionally absent): p.83 (IMG_2305) simple reciprocation, p.85 (2306) shade concepts; unnumbered 2307 force/deflection/return rod; p.87 (2308) updraft, 2309 whistle, p.89 (2310) thermosyphon; p.101 (2311) Tonnetz/thaats/53-note scale; p.103 (2312) tuning and clustering; 2313 Tonnetz/music references; p.107 (2314) bimetal material and ~5/8 inch deflection; 2315 cycle sketch ~1 min close/~8 min open (unclear whether measured); 2316 harmonic sets; p.131 (2317) Memnonic copedants, pedal pitch changes; p.133 (2318) harmonic networks; p.135 (2319) telescoping tube; 2320 through-mount concentrator, 2321 failure modes, 2322 colored sculpture sketch. Images are user legacy contributions; the originals are not reproduced in this folder and are awaiting the user's archive commit.
+- Legacy videos: [CAD concepts](https://www.youtube.com/watch?v=jtqR-WuZHnU), [solar thermal organ prototype field test1](https://www.youtube.com/watch?v=Vv0ulNLRkWM). Playback stalled; the CAD page preview was visible, not the motion sequence; field-test footage/audio not inspected. Recover source files from the original uploader or original recordings, then inspect visuals and audio. Don't substitute synthetic video for experimental evidence.
+
+## 6. Next joint working session
+
+Inspect the existing solar bimetallic reciprocator on the bench: photos of hinge, clamp, strip, shaft, bearings, shade and linkage at both limits; measure displacement and available force under safe controlled conditions, then compare COTS low-friction pivots, cable/drum or rocker, bistability, counterbalance and return. Assess whether enough work is delivered over a full cycle before choosing a linkage. Concentrated light, glass, hot surfaces and public installation hazards need separate evaluation. Wind is deferred at this stage. No final engineering design before this joint examination.
+
+Recover other notebook experimental records as Michael finds them, with original images and page IDs, an index, and separate annotations. Avoid imposing dates on the notebooks; record known capture dates separately from unknown entry dates. Michael alone commits the legacy archive. Future iterations and collaborations belong here in Futures.
+
+Priority among the three artistic concepts remains open for Michael's discussion; one floral hinge or one throat acoustic module are both reasonable early proof-of-principle routes.
