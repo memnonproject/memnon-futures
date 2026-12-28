@@ -1,0 +1,25 @@
+name: Preserve original Monumemnonium video
+on:
+  push:
+    branches: [preserve-monumemnonium-study-01]
+    paths:
+      - '.github/workflows/preserve-monumemnonium-study-01.yml'
+permissions:
+  contents: write
+jobs:
+  restore:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Restore and validate original bytes
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd 'Washington_Monumemnonium_Study_01'
+          cat .transfer/Washington_Monumemnonium_Study_01.mp4.part-00 .transfer/Washington_Monumemnonium_Study_01.mp4.part-01 > Washington_Monumemnonium_Study_01.mp4
+          echo '2b62e455d599cdd227e0936830bea9d57042bcb828f8eeace79ecc3ee387a1d5  Washington_Monumemnonium_Study_01.mp4' | sha256sum -c -
+          test "$(git hash-object Washington_Monumemnonium_Study_01.mp4)" = 0d32eb102b2543e427f5426116be47046732e3b8
+          git add Washington_Monumemnonium_Study_01.mp4
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Restore original MP4 with verified SHA-256'
+          git push origin HEAD:refs/heads/preserve-monumemnonium-study-01
