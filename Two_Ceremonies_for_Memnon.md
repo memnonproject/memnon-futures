@@ -49,3 +49,19 @@ End before the note arrives.
 Wolfgang Scheffler's [Development of a Solar Crematorium](https://images.wikia.com/solarcooking/images/e/e0/Granada06_wolfgang_scheffler2.pdf) credits residents of Valsad, Gujarat, with proposing solar cremation and describes collaboration with Ronnie Sabawalla in Baroda. The paper reports a small chamber experiment with goat meat and describes plans for a full-scale chamber. A recollection of a body passing section by section through a focal plane remains unverified. [Local reporting in 2009](https://timesofindia.indiatimes.com/city/vadodara/solar-energy-based-crematorium-for-a-green-environment/articleshow/5255842.cms) describes an experimental installation near Goraj. The fictional rituals here are Duffey's proposal.
 
 [Harvard's Chladni plates demonstration](https://sciencedemonstrations.fas.harvard.edu/presentations/chladni-plates) illustrates how sand collects along the nodal lines of a vibrating plate. The places that move least are where the visible record of the music gathers.
+
+## Development note · The years together
+
+Duffey proposes that the human and the partial coexist until the human dies. This revises the opening premise above. The funeral camera can be a new eye for an old friend. The partial has already had a life.
+
+Try giving them twenty years together. At first they finish one another's sentences. Later they disagree about the tuning of the last two tubes. The human loves the slow beating. The partial finds it almost intolerable. Let us see them listening to a trial side by side, each waiting for the other to concede. Together they plan the ceremony that only one of them can attend as a witness.
+
+What does the survivor lose? Perhaps the one person it could always ask whether a particular memory was accurate. Perhaps the witness who could say, “That's how you remember it?”
+
+### The First Anniversary
+
+A year later the partial returns alone. The light takes almost the same path. A little weathering, a passing veil of cloud, a change in the air. The interval they argued over lasts longer this time.
+
+The camera turns toward the place where the human used to listen.
+
+Hold there. Leave the question of grief to the audience. In a later study the same pilgrimage could recur across centuries, with the landscape itself keeping time.
